@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  🌐 <a href="https://rxhrxh520.github.io/no-card-left/"><b>GitHub Pages 在线体验</b></a>
+  &nbsp;·&nbsp;
+  🚀 <a href="https://www.rxh.asia/github/card/"><b>独立站点在线体验</b></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/github/stars/RXHrxh520/no-card-left?style=social" alt="Stars">
   <img src="https://img.shields.io/github/last-commit/RXHrxh520/no-card-left?color=ff69b4" alt="Last Commit">
   <br>
@@ -85,7 +91,7 @@
 
 ## 怎么用
 
-1. **打开**：从 [Releases](https://github.com/RXHrxh520/no-card-left/releases) 下载 `no-card-left.html`，直接用浏览器打开；或下载 `no-card-left.zip`，解压后打开其中的 `index.html`。
+1. **打开**：直接访问 [GitHub Pages 在线版](https://rxhrxh520.github.io/no-card-left/) 或 [独立站点在线版](https://www.rxh.asia/github/card/)；也可以从 [Releases](https://github.com/RXHrxh520/no-card-left/releases) 下载 `no-card-left.html` 打开，或下载 `no-card-left.zip` 解压后打开其中的 `index.html`。
 2. **记录**：点击卡片即可点亮，再点一次取消；长按卡片可进入批量模式。
 3. **切换**：使用右上角按钮切换深色 / 浅色模式与简体中文 / English。
 4. **备份**：换设备或清理浏览器数据前，到「备份 / 恢复」导出 JSON 文件或复制进度码。
